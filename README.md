@@ -102,3 +102,8 @@ The safeguard reduces pressure to guess, but it does not prevent someone from ru
 ### Demo Video
 https://drive.google.com/file/d/1GguX459hDstPiqbONhojLd0theSnia8l/view?usp=sharing
 
+## Final Project Documents
+
+- [Final Product Requirements Document](prd-final.md)
+- [Implementation and Ethics Reflection](implementation-ethics.md)
+
