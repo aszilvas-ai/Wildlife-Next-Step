@@ -15,7 +15,6 @@ The idea for Wildlife Next Step came partly from my experience finding a young r
 5. If the result suggests professional guidance, an Indiana wildlife rehabilitator directory appears. The user can select a county and review listings whose published animal coverage includes the selected animal. Each listing provides contact information and any available notes about the animals the rehabilitator accepts.
 The prototype encourages the user to check the listing and contact the rehabilitator before making plans. If the situation is urgent or occurs after hours, it also displays guidance for finding another appropriate contact or resource. The directory information comes from an Indiana DNR snapshot, so users should check the current official directory. A listing does not confirm that a rehabilitator is available, will respond, or can accept the animal.
 
-## Features and current status
 
 ## Features and Status at the Checkpoint
 
@@ -30,6 +29,7 @@ The prototype encourages the user to check the listing and contact the rehabilit
 | AI interpretation of a written description | Future | A future version could use AI to organize a user’s description, identify missing details, and ask follow-up questions. No live AI model is connected to the submitted prototype, and the current tests do not establish how accurately a model would perform this task. |
 | Saved sessions | Future | The prototype does not save a user’s progress or past results. Saving a practice session could be considered in a future version, with attention to privacy. |
 | Integration with rehabilitators | Future | The prototype does not send reports to rehabilitators or confirm their availability. Direct communication or an updated directory could be considered in the future. |
+
 The current version uses a five-screen question flow. It presents fictional situations and does not save or send answers as a wildlife report. A listing or message draft is not confirmation that a rehabilitator is available.
 
 ## Intended AI role and user control
