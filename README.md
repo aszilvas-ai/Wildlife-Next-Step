@@ -14,7 +14,7 @@
 
 - The AI behavior is simulated with preset follow-up questions and rule-based recommendations. The app does not currently use a live AI model to understand the user’s own written description.
 
-## Test Results
+## Initial Checkpoint Test Results (Before Revisions)
   
 | Test | Input or Action | What Happened | Pass, Partial, or Fail |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 1. The AI behavior is still simulated. The prototype uses preset follow-up questions and rule-based recommendations instead of a live AI model that can understand a user’s written description. Eventually, I'd like to be rid of the simulated AI and actually utilize it.
 
 2. The error handling needs improvement. During testing, entering “unknown” for every question still produced a recommendation to contact a wildlife rehabilitator instead of asking the user for more information. The next version should block unsupported recommendations and highlight missing answers.
+   <li>Indented letter item a</li> This has been fixed.
 
 3. The prototype does not save a user’s progress or past results. If a user refreshes the page or leaves the app, they must start the wildlife scenario again. A later version could save a practice session or let a teacher review completed scenarios.
 </br>
