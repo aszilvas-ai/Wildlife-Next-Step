@@ -86,6 +86,8 @@ The safeguard reduces pressure to guess, but it does not prevent someone from ru
 
 - Development assistance: ChatGPT helped me craft prompts for Replit based on peer feedback, organize my test results into table form, fix a bug that was crashing my website, and revise my demo script.
 
+- Writing guide: ChatGPT reviewed my README, implementation-ethics, and prd-final to make sentence strengthening changes.
+
 - Representative prompts:
   1. I asked Replit to improve the “Not sure” experience so a user could continue without guessing. It added a clue, allowed the user to continue with uncertainty, and showed “More information needed” when an important answer was unknown. I then asked for more guidance for someone who still could not tell whether the animal was injured.
 
