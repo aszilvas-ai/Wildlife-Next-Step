@@ -51,10 +51,7 @@ The user interacts with a web interface that presents fictional examples, questi
 - A peer found urgent after-hours information below contact details and thought they should be seen earlier. It was moved ahead of the provider listings. 
 - In a test, changing a fictional injury answer from no visible injury to visible bleeding preserved the other answers and changed the result to professional guidance. This demonstrates user control for that scenario.
 
-The detailed checkpoint feedback table, five-case evaluation, and before-and-after comparison are in the [project README](https://github.com/aszilvas-ai/Wildlife-Next-Step#readme). The tests are early evidence about the prototype experience and scripted outputs, but they are not proof of readiness for real-world use. Speaking with actual animal rehabbers would give a better sense on the helpfulness of this prototype.
-README.md#response-to-peer-feedback
-README.md#evaluation-of-the-revised-prototype
-README.md#before-and-after
+The [checkpoint feedback table](README.md#response-to-peer-feedback), [five-case evaluation](README.md#evaluation-of-the-revised-prototype), and [before-and-after comparison](README.md#before-and-after) are in the [project README](README.md). The tests are early evidence about the prototype experience and scripted outputs, but they are not proof of readiness for real-world use. Speaking with actual wildlife rehabilitators would give a better sense of how helpful this prototype is.
 
 ## Limitations and priorities
 
