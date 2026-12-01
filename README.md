@@ -82,7 +82,7 @@ The safeguard reduces pressure to guess, but it does not prevent someone from ru
 
 ### AI-Use Disclosure
 
-- Tools used: I used ChatGPT and the Replit Agent while developing Wildlife Next Step. Gemini neon formatted my single slide for the prototype.
+- Tools used: I used ChatGPT and the Replit Agent while developing Wildlife Next Step. Gemini 4 Neon formatted my single slide for the prototype.
 
 - Development assistance: ChatGPT helped me craft prompts for Replit based on peer feedback, organize my test results into table form, fix a bug that was crashing my website, and revise my demo script.
 
