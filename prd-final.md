@@ -1,7 +1,7 @@
 # Wildlife Next Step: Final Product Requirements Document
 ## Problem and primary user
 
-People who find a wild animal often want to help but may not know whether intervention is needed or whom to contact. Finding a rehabilitator who works with a particular animal can require searching through directories, especially outside normal hours. Unnecessary intervention may affect the animal and use limited rehabilitation resources, while delayed help can also have consequences. For this specific model, I am focused on people who find animals in Indiana.
+People who find a wild animal often want to help but may not know whether intervention is needed or whom to contact. Finding a rehabilitator who works with a particular animal can require searching through directories, especially outside normal hours. Unnecessary intervention may affect the animal and use limited rehabilitation resources, while delayed help can also have consequences. For this specific prototype, I am focused on people who find animals in Indiana.
 A 2024 YouGov survey reported by IFAW illustrates this gap. More than 80% of Australian adults surveyed were willing to help injured wildlife, but only about half knew whom to contact. Wanting to help and knowing how to help are not always the same. Source: IFAW and YouGov
 The intended user is a member of the public who encounters a wild animal and needs a clearer next step, possibly outside a rehabilitator’s normal hours. They may not know the animal’s species, have little experience with wildlife, and feel an urgent desire to help. Wildlife Next Step is intended to make information easier to navigate and help users understand their options. It is a guide to wildlife professionals and official resources, not a replacement for them.
 The idea for Wildlife Next Step came partly from my experience finding a young raccoon and trying to locate an Ohio rehabilitator who would accept it. It was evening, and finding animal-specific contact information and reaching someone took substantial searching. The Ohio Division of Wildlife’s rehabilitator directory shows why finding a match can require extra work. Many rehabilitators do not accept raccoons, including some because of restrictions related to the raccoon rabies strain barrier zone. This experience made me want to create a clearer way for people to find relevant wildlife resources.
@@ -42,7 +42,7 @@ The user should remain able to mark information unknown, review and correct answ
 
 ## Implementation overview
 
-The user interacts with a web interface that presents fictional examples, questions, a review screen, and results. Answers remain in the active session and are evaluated by programmed routing rules. The result uses prepared explanations and snapshot of Indiana DNR rehabilitator directory information. Official resource links let a user check the sources. No live AI model or external AI API is connected to the submitted experience and no human manually generates responses during the flow.
+The user interacts with a web interface that presents fictional examples, questions, a review screen, and results. Answers remain in the active session and are evaluated by programmed routing rules. The result uses prepared explanations and a snapshot of Indiana DNR rehabilitator directory information. Official resource links let a user check the sources. No live AI model or external AI API is connected to the submitted experience and no human manually generates responses during the flow.
 
 ## Evidence and product decisions
 
@@ -59,4 +59,4 @@ The prototype currently supports practice, not real reports. It has no live AI, 
 
 The most valuable next step would be to ask a permitted wildlife rehabilitator to review the questions, guidance, and possible impact on their workload. Further priorities are to test more combinations with intended users and establish a reliable process for checking directory information before considering real-world use.
 
-Mu original framing envisioned features such as optional photos, AI interpretation of written descriptions, and expert-reviewed after-hours guidance that all could be visited in future modifications. The first version does not integrate with every rehabilitator, and it does not save progress, photos, or exact wildlife locations. 
+My original framing envisioned features such as optional photos, AI interpretation of written descriptions, and expert-reviewed after-hours guidance that all could be visited in future modifications. The first version does not integrate with every rehabilitator, and it does not save progress, photos, or exact wildlife locations. 
